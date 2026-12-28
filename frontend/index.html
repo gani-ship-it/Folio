@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Folio — Free Swiss-Grade Resume Builder</title>
+    <meta
+      name="description"
+      content="Build a polished, ATS-ready resume with live preview and free PDF downloads. No mandatory registration, no hidden paywalls."
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('resume-builder-theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = saved === 'dark' || (!saved && prefersDark);
+          if (isDark) document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

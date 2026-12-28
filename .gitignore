@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+
+# Build & cache outputs
+frontend/dist/
+*.tsbuildinfo
+.vite/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment & credentials
+.env
+.env.local
+.env.*.local
+*firebase-adminsdk*.json
+*serviceAccount*.json
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

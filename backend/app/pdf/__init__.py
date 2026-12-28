@@ -1,0 +1,1 @@
+"""Playwright PDF generation service."""
